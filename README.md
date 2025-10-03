@@ -99,6 +99,6 @@ That's all.
 
 Enjoy and please Star this repo if you like it.
 
-- Johannes
+- Nazar
 
 
